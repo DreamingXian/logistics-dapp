@@ -134,12 +134,7 @@ cd logistics-dapp
 ```
 
 #### Step 2: Replace .env.example 
-For safety purpose, the .env file should be included for the .gitignore so that the api key or some other private info not being leaks, but since this is a public project, the key will be listed here for your testing purpose.
-Replace the content of .env.example, and change it to .env file without the ".example"
-# Pinata connection
-PINATA_API_KEY=9c2491168ab20f5b9e0b
-PINATA_API_SECRET=59a45a98185cd07a459960e8d85e24c2e737cb6717dd6f927c660e8bda35f0b7
-PINATA_JWT=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySW5mb3JtYXRpb24iOnsiaWQiOiI0NDNmYWVkOC0zYmEzLTRkMzMtYmJmOS1iMGUzYWU4YmEwMzAiLCJlbWFpbCI6InRhbnN4LXBtMjNAc3R1ZGVudC50YXJjLmVkdS5teSIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJwaW5fcG9saWN5Ijp7InJlZ2lvbnMiOlt7ImRlc2lyZWRSZXBsaWNhdGlvbkNvdW50IjoxLCJpZCI6IkZSQTEifSx7ImRlc2lyZWRSZXBsaWNhdGlvbkNvdW50IjoxLCJpZCI6Ik5ZQzEifV0sInZlcnNpb24iOjF9LCJtZmFfZW5hYmxlZCI6ZmFsc2UsInN0YXR1cyI6IkFDVElWRSJ9LCJhdXRoZW50aWNhdGlvblR5cGUiOiJzY29wZWRLZXkiLCJzY29wZWRLZXlLZXkiOiI5YzI0OTExNjhhYjIwZjViOWUwYiIsInNjb3BlZEtleVNlY3JldCI6IjU5YTQ1YTk4MTg1Y2QwN2E0NTk5NjBlOGQ4NWUyNGMyZTczN2NiNjcxN2RkNmY5MjdjNjYwZThiZGEzNWYwYjciLCJleHAiOjE4MjAwNjMzMDB9.7ycxlItBwToFxj0D9w7Igq5y9fVoe3bhf1ncIy3fc30
+For safety purpose, the .env file should be included for the .gitignore so that the api key or some other private info not being leaks
 
 # Sepolia Public Testnet
 SEPOLIA_RPC_URL=https://eth-sepolia.g.alchemy.com/v2/alch_VsgfFKkyXk-tGtAPNT3rs
